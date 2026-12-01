@@ -2,3 +2,4 @@
 *.kicad_prl
 *.lck
 /KiCAD/.history
+/KiCAD/_restore_backup_*/
