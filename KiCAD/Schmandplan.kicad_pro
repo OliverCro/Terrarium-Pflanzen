@@ -663,21 +663,12 @@
         "filename": "Schmandplan.kicad_sch",
         "name": "Schmandplan",
         "uuid": "1541224f-f6ad-4880-a99c-f9554ef53f7b"
-      },
-      {
-        "filename": "Schmandplan.kicad_sch",
-        "name": "Schmandplan",
-        "uuid": "20e55678-02c1-41c1-81be-8c21d81c4216"
       }
     ],
-    "used_designators": "#FLG1,#PWR1-25,#PWR27-31,3.3V1,5V1,C1-4,F1,J1-2,J5,M1-2,Q1,R1-2,S2,U1-6,V6",
+    "used_designators": "#FLG1,#PWR1-25,#PWR27-37,3.3V1,5V1,C1-4,F1,J1-2,J5,M1-2,Q1,R1-5,S2,SW1-3,U1-6,V6",
     "variants": []
   },
   "sheets": [
-    [
-      "20e55678-02c1-41c1-81be-8c21d81c4216",
-      "Unbenannt"
-    ],
     [
       "1541224f-f6ad-4880-a99c-f9554ef53f7b",
       "Schmandplan"
