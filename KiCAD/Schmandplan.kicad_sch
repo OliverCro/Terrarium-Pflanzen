@@ -11404,7 +11404,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 125.73 107.6452 0)
 			(hide yes)
 			(show_name no)
@@ -16484,7 +16484,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Battery:BatteryHolder_Keystone_1060_1x2032"
 			(at 123.444 101.6 90)
 			(hide yes)
 			(show_name no)
