@@ -7216,12 +7216,6 @@
 		(uuid "1d6da490-fe3d-41f7-8c85-c0578a33d88e")
 	)
 	(junction
-		(at 232.41 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "27d2c70d-85fc-4959-878c-26189ad2cdce")
-	)
-	(junction
 		(at 232.41 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7298,12 +7292,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93f11185-3417-40e9-8d29-bded8b335716")
-	)
-	(junction
-		(at 232.41 19.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "97b8f24c-8f58-456a-8d33-47d626a55c0d")
 	)
 	(junction
 		(at 229.87 53.34)
@@ -8895,16 +8883,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 19.05) (xy 232.41 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd3ebbe5-78c2-4958-a6be-3cfefe99c180")
-	)
-	(wire
-		(pts
 			(xy 93.98 168.91) (xy 93.98 167.64)
 		)
 		(stroke
@@ -8972,6 +8950,16 @@
 			(type default)
 		)
 		(uuid "cb2687b5-9169-4e70-add3-f6cb01c3ca09")
+	)
+	(wire
+		(pts
+			(xy 232.41 20.32) (xy 232.41 19.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce7ec38d-0382-4904-afd8-9c51ddf35f6c")
 	)
 	(wire
 		(pts
@@ -9285,7 +9273,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 26.67) (xy 232.41 31.75)
+			(xy 232.41 27.94) (xy 232.41 31.75)
 		)
 		(stroke
 			(width 0)
@@ -11933,7 +11921,7 @@
 	)
 	(symbol
 		(lib_id "Device:Fuse")
-		(at 232.41 22.86 0)
+		(at 232.41 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11943,7 +11931,7 @@
 		(dnp no)
 		(uuid "5885eec3-aa4e-411a-89ef-a93627f7ec06")
 		(property "Reference" "F1"
-			(at 234.95 21.5899 0)
+			(at 234.95 22.8599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11954,7 +11942,7 @@
 			)
 		)
 		(property "Value" "Fuse"
-			(at 234.95 24.1299 0)
+			(at 234.95 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11965,7 +11953,7 @@
 			)
 		)
 		(property "Footprint" "Footprint_custom:Fuse_Holder_Custom"
-			(at 251.206 27.178 0)
+			(at 251.206 28.448 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11975,7 +11963,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 22.86 0)
+			(at 232.41 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11986,7 +11974,7 @@
 			)
 		)
 		(property "Description" "Fuse"
-			(at 232.41 22.86 0)
+			(at 232.41 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15557,7 +15545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.de/datasheet/3/1460/1/LFXTAL084885.pdf"
 			(at 97.79 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -17448,7 +17436,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.mouser.de/en/ProductDetail/Renata/SMTM2032?qs=aopNjFtpd%2Ftye5i5BTMrzQ%3D%3D"
 			(at 81.534 162.56 90)
 			(hide yes)
 			(show_name no)
