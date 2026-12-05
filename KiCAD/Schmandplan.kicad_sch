@@ -6998,8 +6998,8 @@
 		)
 	)
 	(rectangle
-		(start 61.595 95.25)
-		(end 95.885 123.825)
+		(start 60.96 93.98)
+		(end 96.52 125.095)
 		(radius 0.254)
 		(stroke
 			(width 0.127)
@@ -7008,11 +7008,11 @@
 		(fill
 			(type none)
 		)
-		(uuid "60a2c2e9-2e68-42f7-9869-93300e6287bb")
+		(uuid "465e0253-1167-457a-a400-2def8566a972")
 	)
 	(rectangle
 		(start 60.96 130.81)
-		(end 95.25 159.385)
+		(end 96.52 159.385)
 		(radius 0.254)
 		(stroke
 			(width 0.127)
@@ -7128,7 +7128,7 @@
 	)
 	(text "Oscilator for RTC"
 		(exclude_from_sim no)
-		(at 72.39 93.472 0)
+		(at 71.374 92.202 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -7246,7 +7246,7 @@
 	)
 	(text "Reset Circuit"
 		(exclude_from_sim no)
-		(at 188.214 94.234 0)
+		(at 188.214 93.726 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -7258,7 +7258,7 @@
 	)
 	(text "Heizelement Transistor"
 		(exclude_from_sim no)
-		(at 251.46 15.748 0)
+		(at 251.46 16.002 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -7279,6 +7279,16 @@
 			)
 		)
 		(uuid "8c6ed06b-ca0b-4c36-8e73-24a583cbf99f")
+	)
+	(text "04.12.2026\n"
+		(exclude_from_sim no)
+		(at 212.852 193.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9014cf9e-025d-4f50-b138-75b598baee80")
 	)
 	(text "Temperatursensor"
 		(exclude_from_sim no)
@@ -7339,6 +7349,16 @@
 			)
 		)
 		(uuid "c2e292fb-d668-4c18-97d3-baccbd156527")
+	)
+	(text "1.infinite"
+		(exclude_from_sim no)
+		(at 273.812 193.294 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "da997718-8ad5-48bb-8c51-e599bcfaf85a")
 	)
 	(text "Heizelement"
 		(exclude_from_sim no)
@@ -8164,7 +8184,7 @@
 	)
 	(polyline
 		(pts
-			(xy 57.15 161.29) (xy 95.885 161.29)
+			(xy 55.88 165.1) (xy 96.52 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8424,7 +8444,7 @@
 	)
 	(polyline
 		(pts
-			(xy 57.15 17.78) (xy 57.15 161.29)
+			(xy 55.88 17.78) (xy 55.88 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8474,7 +8494,7 @@
 	)
 	(polyline
 		(pts
-			(xy 95.885 161.29) (xy 95.885 194.31)
+			(xy 96.52 165.1) (xy 96.52 194.31)
 		)
 		(stroke
 			(width 0)
@@ -10314,7 +10334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_MIC29300-5.0WT_Vertical"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 218.44 53.975 0)
 			(hide yes)
 			(show_name no)
@@ -12512,8 +12532,9 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Transistor"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23_Handsoldering"
 			(at 261.366 39.624 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14705,7 +14726,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_MIC29300-5.0WT_Vertical"
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
 			(at 177.8 53.975 0)
 			(hide yes)
 			(show_name no)
