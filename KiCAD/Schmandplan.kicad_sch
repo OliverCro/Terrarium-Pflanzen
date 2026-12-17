@@ -6555,308 +6555,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GNDPWR"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "GNDPWR"
-				(at 0 -3.302 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global ground"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "GNDPWR_0_1"
-				(polyline
-					(pts
-						(xy -1.016 -1.27) (xy -1.27 -2.032) (xy -1.27 -2.032)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -1.27) (xy -0.762 -2.032) (xy -0.762 -2.032)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy 0 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.27) (xy -0.254 -2.032) (xy -0.254 -2.032)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.508 -1.27) (xy 0.254 -2.032) (xy 0.254 -2.032)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 -1.27) (xy -1.016 -1.27) (xy -1.016 -1.27)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 -1.27) (xy 0.762 -2.032) (xy 0.762 -2.032) (xy 0.762 -2.032)
-					)
-					(stroke
-						(width 0.2032)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GNDPWR_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:PWR_FLAG"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#FLG"
-				(at 0 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "PWR_FLAG"
-				(at 0 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Special symbol for telling ERC where power comes from"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "flag power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_0"
-				(pin power_out line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(symbol "PWR_FLAG_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:VCC"
 			(power global)
 			(pin_numbers
@@ -7403,12 +7101,6 @@
 		(uuid "1b969e0d-c127-47c8-86a9-43ced360d415")
 	)
 	(junction
-		(at 203.2 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1d6da490-fe3d-41f7-8c85-c0578a33d88e")
-	)
-	(junction
 		(at 187.96 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7433,12 +7125,6 @@
 		(uuid "516a34f9-a43b-426d-b97c-5d01ff50c9b5")
 	)
 	(junction
-		(at 260.35 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "51fd0e60-4980-4949-be35-37c7c6209e2d")
-	)
-	(junction
 		(at 100.33 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7449,12 +7135,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54c0b124-ab54-4b97-8079-429fc48bf63b")
-	)
-	(junction
-		(at 265.43 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5b31ae88-4174-44ea-9abf-de430f6ce58d")
 	)
 	(junction
 		(at 72.39 109.22)
@@ -7884,16 +7564,6 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 30.48) (xy 30.48 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e43690a-78e7-4b5f-9569-e042644ad60e")
-	)
-	(wire
-		(pts
 			(xy 138.43 24.13) (xy 138.43 25.4)
 		)
 		(stroke
@@ -7931,16 +7601,6 @@
 			(type default)
 		)
 		(uuid "224fecbf-e39a-4494-a15c-524319fb6c89")
-	)
-	(wire
-		(pts
-			(xy 203.2 111.76) (xy 210.82 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "234323f8-895c-4565-baa8-7831a7e69043")
 	)
 	(wire
 		(pts
@@ -8264,16 +7924,6 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 105.41) (xy 260.35 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57e16688-047f-4b8a-b3ec-a62538c6c773")
-	)
-	(wire
-		(pts
 			(xy 29.21 130.81) (xy 45.72 130.81)
 		)
 		(stroke
@@ -8374,7 +8024,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 106.68) (xy 265.43 107.95)
+			(xy 265.43 105.41) (xy 265.43 107.95)
 		)
 		(stroke
 			(width 0)
@@ -8571,16 +8221,6 @@
 			(type default)
 		)
 		(uuid "73255f59-41ca-4748-8b89-9804553b96da")
-	)
-	(wire
-		(pts
-			(xy 203.2 104.14) (xy 203.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73b110fd-561e-4868-b57a-80222707c617")
 	)
 	(wire
 		(pts
@@ -8944,16 +8584,6 @@
 	)
 	(wire
 		(pts
-			(xy 199.39 111.76) (xy 203.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a34a849e-9c40-4bce-a234-a27b3b5e0e3f")
-	)
-	(wire
-		(pts
 			(xy 125.73 33.02) (xy 125.73 30.48)
 		)
 		(stroke
@@ -9014,16 +8644,6 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 33.02) (xy 31.75 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acc84438-b0a1-48f9-87dc-1b92ae003198")
-	)
-	(wire
-		(pts
 			(xy 250.19 34.29) (xy 251.46 34.29)
 		)
 		(stroke
@@ -9061,16 +8681,6 @@
 			(type default)
 		)
 		(uuid "b5dde548-45f6-403a-8821-2ef666ec9d65")
-	)
-	(wire
-		(pts
-			(xy 195.58 104.14) (xy 203.2 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b770fcb1-6acb-44d1-853d-0818ad4decea")
 	)
 	(wire
 		(pts
@@ -9394,6 +9004,16 @@
 	)
 	(wire
 		(pts
+			(xy 199.39 111.76) (xy 210.82 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3ce77c4-7909-4842-8b80-eb94dff33fbd")
+	)
+	(wire
+		(pts
 			(xy 121.92 48.26) (xy 125.73 48.26)
 		)
 		(stroke
@@ -9434,7 +9054,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 107.95) (xy 260.35 106.68)
+			(xy 260.35 105.41) (xy 260.35 107.95)
 		)
 		(stroke
 			(width 0)
@@ -9541,16 +9161,6 @@
 			(type default)
 		)
 		(uuid "fc7b5ecf-d78c-4cc8-8cc7-e9dce2c42c31")
-	)
-	(wire
-		(pts
-			(xy 265.43 105.41) (xy 265.43 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdfda90d-a09b-4be3-bf82-fe82f8ca2deb")
 	)
 	(wire
 		(pts
@@ -9822,16 +9432,6 @@
 		)
 		(uuid "558ba78a-ffc0-4180-80dd-1aa0dc4355e5")
 	)
-	(label "RESET"
-		(at 195.58 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "5d5d3577-ff87-4303-97ef-a70fa8d04ec9")
-	)
 	(label "OSC32_IN"
 		(at 119.38 135.89 180)
 		(effects
@@ -10102,7 +9702,7 @@
 		)
 		(uuid "b2ec89c5-4463-4814-9fc3-dd2aac7d752b")
 	)
-	(label "RESET"
+	(label "Circuit_NRST"
 		(at 36.83 156.21 0)
 		(effects
 			(font
@@ -11131,84 +10731,6 @@
 			(project "Schmandplan"
 				(path "/1541224f-f6ad-4880-a99c-f9554ef53f7b"
 					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GNDPWR")
-		(at 21.59 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "299019a2-2d8b-409f-b33f-d0a2779e616e")
-		(property "Reference" "#PWR019"
-			(at 21.59 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GNDPWR"
-			(at 21.463 36.83 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 21.59 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 21.59 34.29 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 21.59 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "94acafc4-cd32-4a2b-99ca-93c8986ec6e2")
-		)
-		(instances
-			(project "Schmandplan"
-				(path "/1541224f-f6ad-4880-a99c-f9554ef53f7b"
-					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -13582,84 +13104,6 @@
 			(project "Schmandplan"
 				(path "/1541224f-f6ad-4880-a99c-f9554ef53f7b"
 					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 21.59 30.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8648710f-df10-4e74-8429-f7271aed499f")
-		(property "Reference" "#FLG01"
-			(at 21.59 28.575 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 21.59 25.4 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 21.59 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 21.59 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 21.59 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5de2a841-b723-49c4-9b46-7ea18754d446")
-		)
-		(instances
-			(project "Schmandplan"
-				(path "/1541224f-f6ad-4880-a99c-f9554ef53f7b"
-					(reference "#FLG01")
 					(unit 1)
 				)
 			)
